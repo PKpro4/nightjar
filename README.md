@@ -16,7 +16,8 @@ companion device. Rust core, and an interface made of particles.
 
 Nightjar then looks here for new versions by itself. For the first update Android asks
 once to allow installs from Nightjar. From Android 12 on, later ones install while the
-app is closed; older versions ask each time. This can be changed under Settings, Updates. **Version 0.4.1 and older cannot do this yet**, so
+app is closed; older versions ask each time.
+Google Play Protect may still ask to scan a version it has not seen yet. This can be changed under Settings, Updates. **Version 0.4.1 and older cannot do this yet**, so
 install 0.5.0 over it once. Your chats and settings stay.
 
 ## What it does
