@@ -14,8 +14,9 @@ companion device. Rust core, and an interface made of particles.
 2. Download the file ending in `arm64-v8a.apk`. (`x86_64` is for emulators and some Chromebooks.)
 3. Open it and allow the installation. Android 8 or newer.
 
-Nightjar then looks here for new versions by itself and installs them. This can be
-changed under Settings, Updates. **Version 0.4.1 and older cannot do this yet**, so
+Nightjar then looks here for new versions by itself. For the first update Android asks
+once to allow installs from Nightjar. From Android 12 on, later ones install while the
+app is closed; older versions ask each time. This can be changed under Settings, Updates. **Version 0.4.1 and older cannot do this yet**, so
 install 0.5.0 over it once. Your chats and settings stay.
 
 ## What it does
